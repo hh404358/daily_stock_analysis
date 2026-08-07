@@ -1,0 +1,121 @@
+[
+  {
+    "code": "600519",
+    "name": "贵州茅台",
+    "price": 0,
+    "change_pct": 0,
+    "error": "Remote end closed connection without response"
+  },
+  {
+    "code": "300750",
+    "name": "宁德时代",
+    "price": 0,
+    "change_pct": 0,
+    "error": "Remote end closed connection without response"
+  },
+  {
+    "code": "002594",
+    "name": "比亚迪",
+    "price": 0,
+    "change_pct": 0,
+    "error": "Remote end closed connection without response"
+  },
+  {
+    "code": "000601",
+    "name": "力帆科技",
+    "price": 0,
+    "change_pct": 0,
+    "error": "Remote end closed connection without response"
+  },
+  {
+    "code": "600666",
+    "name": "瑞芯微",
+    "price": 0,
+    "change_pct": 0,
+    "error": "Remote end closed connection without response"
+  },
+  {
+    "code": "601857",
+    "name": "中国石油",
+    "price": 0,
+    "change_pct": 0,
+    "error": "Remote end closed connection without response"
+  },
+  {
+    "code": "601015",
+    "name": "陕西黑猫",
+    "price": 0,
+    "change_pct": 0,
+    "error": "Remote end closed connection without response"
+  },
+  {
+    "code": "600815",
+    "name": "厦工股份",
+    "price": 0,
+    "change_pct": 0,
+    "error": "Remote end closed connection without response"
+  },
+  {
+    "code": "002490",
+    "name": "山东墨龙",
+    "price": 0,
+    "change_pct": 0,
+    "error": "Remote end closed connection without response"
+  },
+  {
+    "code": "600095",
+    "name": "哈高科",
+    "price": 0,
+    "change_pct": 0,
+    "error": "Remote end closed connection without response"
+  },
+  {
+    "code": "002840",
+    "name": "华统股份",
+    "price": 0,
+    "change_pct": 0,
+    "error": "Remote end closed connection without response"
+  },
+  {
+    "code": "000735",
+    "name": "罗牛山",
+    "price": 0,
+    "change_pct": 0,
+    "error": "Remote end closed connection without response"
+  },
+  {
+    "code": "300059",
+    "name": "东方财富",
+    "price": 0,
+    "change_pct": 0,
+    "error": "Remote end closed connection without response"
+  },
+  {
+    "code": "600313",
+    "name": "农发种业",
+    "price": 0,
+    "change_pct": 0,
+    "error": "Remote end closed connection without response"
+  },
+  {
+    "code": "600900",
+    "name": "长江电力",
+    "price": 0,
+    "change_pct": 0,
+    "error": "Remote end closed connection without response"
+  },
+  {
+    "code": "601868",
+    "name": "能建股份",
+    "price": 0,
+    "change_pct": 0,
+    "error": "Remote end closed connection without response"
+  },
+  {
+    "code": "002015",
+    "name": "霞客环保",
+    "price": 0,
+    "change_pct": 0,
+    "error": "Remote end closed connection without response"
+  }
+]
